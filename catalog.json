@@ -1,5 +1,168 @@
 {
   "schema_version": 1,
-  "catalog_version": 1,
-  "images": []
+  "catalog_version": 2,
+  "images": [
+    {
+      "id": "mountains-local",
+      "name_es": "Montañas de Laos",
+      "category": "mountains",
+      "url": "https://raw.githubusercontent.com/nivekmix/CleanYourTV-Wallpapers/main/wallpapers/mountains/mountains-local.webp",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "size_bytes": 234244,
+      "author": "Basile Morin",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Karst_mountains_colorful_clouds_and_mist_at_sunrise_from_the_top_of_Mount_Nam_Xay_Vang_Vieng_Laos.jpg"
+      },
+      "sha256": "d1b76b4ef554cc93f71b73fc23a20c54abd8cb53f56f7b9e46d243ef6a4603d6"
+    },
+    {
+      "id": "oceans-local",
+      "name_es": "Costa del Pacífico",
+      "category": "oceans",
+      "url": "https://raw.githubusercontent.com/nivekmix/CleanYourTV-Wallpapers/main/wallpapers/oceans/oceans-local.webp",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "size_bytes": 428790,
+      "author": "Alexey Komarov",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_Coast_of_California_2019-09-22-2.jpg"
+      },
+      "sha256": "8c4fe7b0ca5fc6503e9815a23adf8dfbfb8a26e1a28e8df0ea9884e6a733896f"
+    },
+    {
+      "id": "forests-local",
+      "name_es": "Bosque de Lierneux",
+      "category": "forests",
+      "url": "https://raw.githubusercontent.com/nivekmix/CleanYourTV-Wallpapers/main/wallpapers/forests/forests-local.webp",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "size_bytes": 474072,
+      "author": "Trougnouf (Benoit Brummer)",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mossy_forest_in_Lierneux_(DSC01260).jpg"
+      },
+      "sha256": "556e5c3bc657e22256fbce40d9082a8c0f093c9af85783f2c12c9b4817ab7716"
+    },
+    {
+      "id": "deserts-local",
+      "name_es": "Dunas del desierto",
+      "category": "deserts",
+      "url": "https://raw.githubusercontent.com/nivekmix/CleanYourTV-Wallpapers/main/wallpapers/deserts/deserts-local.webp",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "size_bytes": 271556,
+      "author": "JSPhotography2016",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Desert_Dunes.jpg"
+      },
+      "sha256": "6c5d0add26a9a7a5a556feb7f43193d780953316ffc3f97eceba6364d21ffc89"
+    },
+    {
+      "id": "auroras-local",
+      "name_es": "Aurora en Abisko",
+      "category": "auroras",
+      "url": "https://raw.githubusercontent.com/nivekmix/CleanYourTV-Wallpapers/main/wallpapers/auroras/auroras-local.webp",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "size_bytes": 230324,
+      "author": "Pavel.shyshkouski",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aurora_in_Abisko_near_Tornetr%C3%A4sk.jpg"
+      },
+      "sha256": "d64c791383d6ce99cc4c883f042e456d792219ae78028f29bb7095bd028c7515"
+    },
+    {
+      "id": "lakes-local",
+      "name_es": "Lago de montaña",
+      "category": "lakes",
+      "url": "https://raw.githubusercontent.com/nivekmix/CleanYourTV-Wallpapers/main/wallpapers/lakes/lakes-local.webp",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "size_bytes": 234510,
+      "author": "Bonnie Moreland",
+      "license": {
+        "name": "CC0",
+        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Mountain_Landscape.jpg"
+      },
+      "sha256": "ebcc7c59d51ad68517e126d5601358c3da390c3d2df4f5dcd001db41612eb68e"
+    },
+    {
+      "id": "mountains-01",
+      "name_es": "Montañas Durmitor",
+      "category": "mountains",
+      "url": "https://raw.githubusercontent.com/nivekmix/CleanYourTV-Wallpapers/main/wallpapers/mountains/mountains-01.webp",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "size_bytes": 468610,
+      "author": "Pudelek",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Durmitor_mountains,_Montenegro.jpg"
+      },
+      "sha256": "673cfdd8acb18360ad76aa514398d42c6c0d20ec47908c39bc2942a9691bc43f"
+    },
+    {
+      "id": "mountains-02",
+      "name_es": "Montañas de Ergaki",
+      "category": "mountains",
+      "url": "https://raw.githubusercontent.com/nivekmix/CleanYourTV-Wallpapers/main/wallpapers/mountains/mountains-02.webp",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "size_bytes": 424198,
+      "author": "Vyacheslav Argenberg",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ergaki,_Peak_Molodezhnyy,_Sayan_Mountains,_Russia.jpg"
+      },
+      "sha256": "bb83cd3b478fde3d960cfbdd7b2e6850e59733dd24bfb70d84ffd89f9769569f"
+    },
+    {
+      "id": "mountains-05",
+      "name_es": "Montañas Tatras en invierno",
+      "category": "mountains",
+      "url": "https://raw.githubusercontent.com/nivekmix/CleanYourTV-Wallpapers/main/wallpapers/mountains/mountains-05.webp",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "size_bytes": 265118,
+      "author": "Radek Kucharski",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Winter_in_Tatry_Mountains_-_Poland.jpg"
+      },
+      "sha256": "fdf9e9205ff679cb12d7e29fe98188266039f4442e498821aadbf0b786369358"
+    }
+  ]
 }

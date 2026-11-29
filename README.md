@@ -15,3 +15,7 @@ Catálogo independiente para una futura integración; todavía no está conectad
 3. Para retirar, eliminar la entrada e incrementar la versión; conservar temporalmente el archivo durante una transición si hay clientes con catálogos en caché y después retirarlo. La futura aplicación deberá tolerar imágenes ausentes, HTTP fallido y caché obsoleta.
 
 Una vez exista una integración compatible y un alojamiento autorizado, cambiar el catálogo permitirá añadir o retirar entradas sin actualizar el APK. La versión actual del launcher no consulta este archivo. No incluir secretos ni datos personales.
+
+## Créditos y licencias
+
+Las fotografías y sus adaptaciones tienen licencias individuales. Consulta [CREDITOS.md](CREDITOS.md) para ver autores, fuentes, licencias y modificaciones.
